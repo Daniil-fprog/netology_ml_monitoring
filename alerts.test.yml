@@ -1,0 +1,23 @@
+rule_files:
+  - alerts.yml
+evaluation_interval: 5s
+tests:
+  - interval: 5s
+    input_series:
+      - series: 'ml_model_f1{model="catboost",scenario="combined"}'
+        values: "0.40+0x5"
+      - series: 'ml_model_f1{model="catboost",scenario="control"}'
+        values: "0.60+0x5"
+    alert_rule_test:
+      - eval_time: 10s
+        alertname: ModelF1Low
+        exp_alerts: []
+      - eval_time: 15s
+        alertname: ModelF1Low
+        exp_alerts:
+          - exp_labels:
+              model: catboost
+              scenario: combined
+              severity: warning
+            exp_annotations:
+              summary: "F1 for class bad below 0.50"

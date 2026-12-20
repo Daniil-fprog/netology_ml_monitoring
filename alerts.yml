@@ -1,0 +1,10 @@
+groups:
+  - name: model-quality
+    rules:
+      - alert: ModelF1Low
+        expr: ml_model_f1 < 0.50
+        for: 15s
+        labels:
+          severity: warning
+        annotations:
+          summary: "F1 for class bad below 0.50"
