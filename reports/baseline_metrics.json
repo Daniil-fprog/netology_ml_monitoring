@@ -1,0 +1,7 @@
+{
+  "scenario": "control",
+  "train_size": 600,
+  "n": 200,
+  "accuracy": 0.75,
+  "f1_bad": 0.5098039215686274
+}

@@ -167,7 +167,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 0.08646137518984903
+          "value": 0.0864613751898491
         },
         {
           "id": "213f9789e1a830562443959639c44bab",
@@ -200,7 +200,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 5.708767261854804e-05
+          "value": 5.7087672618547926e-05
         },
         {
           "id": "e38b44877da761ff038c94283d181c3c",
@@ -211,7 +211,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 7.94786255159991e-06
+          "value": 7.947862551599927e-06
         },
         {
           "id": "cad5ef64c6cd6a78621db41f89ca1e31",
@@ -233,7 +233,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 0.08032465718240826
+          "value": 0.0803246571824083
         },
         {
           "id": "2f36eadbfe9ec018d49603e96afe75c1",
@@ -433,7 +433,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 0.08646137518984903
+          "value": 0.0864613751898491
         },
         {
           "id": "213f9789e1a830562443959639c44bab",
@@ -466,7 +466,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 5.708767261854804e-05
+          "value": 5.7087672618547926e-05
         },
         {
           "id": "e38b44877da761ff038c94283d181c3c",
@@ -477,7 +477,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 7.94786255159991e-06
+          "value": 7.947862551599927e-06
         },
         {
           "id": "cad5ef64c6cd6a78621db41f89ca1e31",
@@ -499,7 +499,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 0.08032465718240826
+          "value": 0.0803246571824083
         },
         {
           "id": "2f36eadbfe9ec018d49603e96afe75c1",
@@ -710,7 +710,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 0.11672886178402068
+          "value": 0.11672886178402077
         },
         {
           "id": "84f722d564d54a864a5d1c6fe125c1c8",
@@ -743,7 +743,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 0.00012598322737715492
+          "value": 0.00012598322737715468
         },
         {
           "id": "cad5ef64c6cd6a78621db41f89ca1e31",
@@ -976,7 +976,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 0.11672886178402068
+          "value": 0.11672886178402077
         },
         {
           "id": "84f722d564d54a864a5d1c6fe125c1c8",
@@ -1009,7 +1009,7 @@
             "method": "chi-square p_value",
             "threshold": 0.05
           },
-          "value": 0.00012598322737715492
+          "value": 0.00012598322737715468
         },
         {
           "id": "cad5ef64c6cd6a78621db41f89ca1e31",
