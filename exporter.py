@@ -45,12 +45,14 @@ def main():
     Gauge(
         "ml_model_labeled_rows", "Number of labeled rows used for F1", labels.keys()
     ).labels(**labels).set(scenario["n"])
+
     # Запускаем HTTP-сервер. Prometheus сам забирает значения с /metrics.
     start_http_server(args.port, addr=args.host)
 
     print(
         f"Serving {args.scenario} at http://{args.host}:{args.port}/metrics", flush=True
     )
+
     # Оставляем процесс работать, чтобы /metrics отвечал до остановки через Ctrl+C.
     try:
         while True:
@@ -59,5 +61,9 @@ def main():
         pass
 
 
+# При прямом запуске файла условие выполняется и вызывается main().
+# main() читает параметры запуска, берёт F1 и число записей выбранного сценария
+# из JSON и запускает HTTP-сервер, который отдаёт эти метрики на /metrics.
+# При импорте exporter условие не выполняется и сервер не запускается.
 if __name__ == "__main__":
     main()
